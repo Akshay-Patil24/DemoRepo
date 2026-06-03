@@ -27,6 +27,10 @@ public class DropDown {
 	@FindBy(xpath="//select[@id=\"colors\"]/option")
 	List<WebElement> colors;
 	
+	@FindBy(xpath="//select[@id=\"animals\"]/option")
+	List<WebElement>  List;
+	
+	
 	public void ClickBtn() {
 		SelectBtn.click();
 	}
@@ -50,6 +54,13 @@ public class DropDown {
 	            color.click();
 	        }
 	    }
+	}
+	public void SelectList() {
+		for(WebElement EachList:List) {
+			if(EachList.getText().equals("Lion")) {
+				EachList.click();
+			}
+		}
 	}
 		
 	}

@@ -40,5 +40,6 @@ public class TestClass extends BaseClass {
 		drpdwn.ClickBtn();
 		drpdwn.SelectAll();
 		drpdwn.SelectColors();
+		drpdwn.SelectList();
 	}
 }
